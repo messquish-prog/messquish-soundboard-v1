@@ -1,0 +1,38 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.messquish.soundboard"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="32" />
+10
+11    <application
+11-->/workspaces/messquish-soundboard-v1/app/src/main/AndroidManifest.xml:2:5-13:19
+12        android:debuggable="true"
+13        android:extractNativeLibs="false"
+14        android:label="Messquish&apos;s Soundboard v1"
+14-->/workspaces/messquish-soundboard-v1/app/src/main/AndroidManifest.xml:4:9-50
+15        android:theme="@android:style/Theme.Material.NoActionBar" >
+15-->/workspaces/messquish-soundboard-v1/app/src/main/AndroidManifest.xml:3:9-66
+16        <activity
+16-->/workspaces/messquish-soundboard-v1/app/src/main/AndroidManifest.xml:5:9-12:20
+17            android:name="com.messquish.soundboard.MainActivity"
+17-->/workspaces/messquish-soundboard-v1/app/src/main/AndroidManifest.xml:6:13-41
+18            android:exported="true" >
+18-->/workspaces/messquish-soundboard-v1/app/src/main/AndroidManifest.xml:7:13-36
+19            <intent-filter>
+19-->/workspaces/messquish-soundboard-v1/app/src/main/AndroidManifest.xml:8:13-11:29
+20                <action android:name="android.intent.action.MAIN" />
+20-->/workspaces/messquish-soundboard-v1/app/src/main/AndroidManifest.xml:9:17-68
+20-->/workspaces/messquish-soundboard-v1/app/src/main/AndroidManifest.xml:9:25-66
+21
+22                <category android:name="android.intent.category.LAUNCHER" />
+22-->/workspaces/messquish-soundboard-v1/app/src/main/AndroidManifest.xml:10:17-76
+22-->/workspaces/messquish-soundboard-v1/app/src/main/AndroidManifest.xml:10:27-74
+23            </intent-filter>
+24        </activity>
+25    </application>
+26
+27</manifest>

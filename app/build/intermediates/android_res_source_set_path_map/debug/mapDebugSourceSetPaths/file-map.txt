@@ -1,0 +1,7 @@
+com.messquish.soundboard.app-pngs-0 /workspaces/messquish-soundboard-v1/app/build/generated/res/pngs/debug
+com.messquish.soundboard.app-updated_navigation_xml-1 /workspaces/messquish-soundboard-v1/app/build/generated/updated_navigation_xml/debug
+com.messquish.soundboard.app-packageDebugResources-2 /workspaces/messquish-soundboard-v1/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.messquish.soundboard.app-packageDebugResources-3 /workspaces/messquish-soundboard-v1/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.messquish.soundboard.app-debug-4 /workspaces/messquish-soundboard-v1/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.messquish.soundboard.app-debug-5 /workspaces/messquish-soundboard-v1/app/src/debug/res
+com.messquish.soundboard.app-main-6 /workspaces/messquish-soundboard-v1/app/src/main/res
